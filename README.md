@@ -36,7 +36,7 @@ The application uses **ASP.NET Identity** for authentication.
 Created automatically on application startup:
 
 * **Email:** [admin@example.com](mailto:admin@example.com)
-* **Password:** Ivan050702*
+* **Password:** Admin1238*
 * **Role:** Admin
 
 > ⚠️ It is recommended to change these credentials in production.
