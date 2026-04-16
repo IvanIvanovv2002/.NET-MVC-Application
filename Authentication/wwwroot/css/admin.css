@@ -1,0 +1,87 @@
+﻿.page-title {
+    text-align: left;
+    margin-bottom: 20px;
+    color: #0f172a;
+}
+
+.stats {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.stat-box {
+    background: #0ea5e9;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+    .stat-box h3 {
+        margin: 0;
+        font-size: 28px;
+    }
+
+    .stat-box p {
+        margin: 5px 0 0;
+    }
+
+.table-container {
+    overflow-x: auto;
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+    .custom-table thead {
+        background: #0f172a;
+        color: white;
+    }
+
+    .custom-table th,
+    .custom-table td {
+        padding: 14px;
+        text-align: left;
+    }
+
+    .custom-table tbody tr {
+        border-bottom: 1px solid #eee;
+        transition: 0.2s;
+    }
+
+        .custom-table tbody tr:hover {
+            background: #f1f5f9;
+        }
+
+.name {
+    font-weight: 600;
+}
+
+.email {
+    color: #0ea5e9;
+}
+
+.message {
+    color: #555;
+    max-width: 300px;
+}
+
+.btn-delete {
+    background: #ef4444;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    .btn-delete:hover {
+        background: #dc2626;
+    }

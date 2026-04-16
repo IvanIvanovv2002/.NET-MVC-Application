@@ -1,0 +1,41 @@
+﻿.home h1, .home h2 {
+    margin-bottom: 10px;
+}
+
+.home p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.actions {
+    margin-top: 20px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-right: 10px;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(37,99,235,0.3);
+    }
+
+.btn-secondary {
+    background: #e2e8f0;
+    color: #1e293b;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+    .btn-secondary:hover {
+        background: #cbd5f5;
+    }

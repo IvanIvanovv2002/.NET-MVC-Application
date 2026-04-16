@@ -1,0 +1,43 @@
+﻿@model Authentication.Models.Contact
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacts - MyApp</title>
+    <link rel="stylesheet" href="~/css/contact.css" />
+</head>
+<body>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="success-message">
+            @TempData["Success"]
+        </div>
+    }
+
+    <h2>Contact Us</h2>
+
+    <form asp-action="Contacts" method="post">
+
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+        <span asp-validation-for="Name" class="field-error"></span>
+
+        <label asp-for="Email"></label>
+        <input asp-for="Email" readonly />
+        <span asp-validation-for="Email" class="field-error"></span>
+
+        <label asp-for="Message"></label>
+        <textarea asp-for="Message" rows="5"></textarea>
+        <span asp-validation-for="Message" class="field-error"></span>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    <partial name="_ValidationScriptsPartial" />
+
+</body>
+</html>

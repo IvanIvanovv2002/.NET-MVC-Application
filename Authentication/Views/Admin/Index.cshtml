@@ -1,0 +1,52 @@
+﻿@model List<Authentication.Models.Contact>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Panel - MyApp</title>
+    <link rel="stylesheet" href="~/css/admin.css" />
+</head>
+<body>
+
+    <h2 class="page-title">📩 Contact Messages</h2>
+
+    <div class="stats">
+        <div class="stat-box">
+            <h3>@Model.Count</h3>
+            <p>Total Messages</p>
+        </div>
+    </div>
+
+    <div class="table-container">
+        <table class="custom-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Message</th>
+                    <th style="width:120px;">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (Authentication.Models.Contact msg in Model)
+                {
+                    <tr>
+                        <td class="name">@msg.Name</td>
+                        <td class="email">@msg.Email</td>
+                        <td class="message">@msg.Message</td>
+                        <td>
+                            <form asp-controller="Admin" asp-action="Delete" method="post">
+                                <input type="hidden" name="id" value="@msg.Id" />
+                                <button type="submit" class="btn-delete">Delete</button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

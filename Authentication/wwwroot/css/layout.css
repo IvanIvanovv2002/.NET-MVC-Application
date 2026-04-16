@@ -1,0 +1,81 @@
+﻿body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #f4f6f9, #e2e8f0);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f172a;
+    padding: 16px 40px;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    align-items: center;
+}
+
+    .nav-left a,
+    .nav-right a {
+        color: #e2e8f0;
+        text-decoration: none;
+        margin-left: 20px;
+        font-weight: 500;
+        transition: 0.2s;
+    }
+
+        .nav-left a:hover,
+        .nav-right a:hover {
+            color: #38bdf8;
+        }
+
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 20px;
+    color: #38bdf8;
+}
+
+.user-info {
+    margin-right: 15px;
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+.btn-logout {
+    background: #ef4444;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    .btn-logout:hover {
+        background: #dc2626;
+    }
+
+.main-container {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}

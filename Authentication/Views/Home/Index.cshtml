@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - MyApp</title>
+    <link rel="stylesheet" href="~/css/homeIndex.css" />
+</head>
+<body>
+
+    <div class="home">
+
+        @if (User.Identity.IsAuthenticated)
+        {
+            <h2>Welcome back 👋</h2>
+            <p>You are logged in as <strong>@User.Identity.Name</strong></p>
+
+            <div class="actions">
+                <a href="/contacts" class="btn-primary">Contact Us</a>
+            </div>
+        }
+        else
+        {
+            <h1>Welcome 👋</h1>
+            <p>This is my ASP.NET Core app with authentication and MySQL.</p>
+
+            <div class="actions">
+                <a href="/Identity/Account/Register" class="btn-primary">Get Started</a>
+                <a href="/Identity/Account/Login" class="btn-secondary">Login</a>
+            </div>
+        }
+
+    </div>
+
+</body>
+</html>
