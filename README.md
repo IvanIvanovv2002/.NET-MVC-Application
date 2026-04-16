@@ -144,20 +144,6 @@ dotnet run
 
 ---
 
-## 📌 Future Improvements
-
-* ✨ Edit contact messages
-* 📊 Dashboard statistics
-* 📧 Email notifications
-* 📱 Responsive UI improvements
-* 🔍 Search and filtering in admin panel
-
----
-
-## 📄 License
-
-This project is open-source and available under the MIT License.
-
 ---
 
 ## 👨‍💻 Author
